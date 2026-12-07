@@ -186,6 +186,12 @@ a.act { color: inherit; text-decoration: none; }
   font-size: 14px;
 }
 
+/* ---------- Mosher neben Furion auf gleiche Versalhoehe ---------- */
+/* Gemessen: bei gleicher font-size sind Mosher-Versalien 17,1 % hoeher als
+   Furion Thin (82 zu 70 px bei 100 px, inkl. size-adjust 116 % aus dem
+   @font-face). Wo beide in einer Zeile stehen, wirkt Mosher sonst groesser. */
+.mosher-angeglichen { font-size: calc(1em / 1.171); }
+
 /* ---------- Boothbunny-Kachel ---------- */
 .bb-card > span:nth-child(2) { color: var(--artist) !important; mix-blend-mode: hard-light !important; }
 .bb-card {
