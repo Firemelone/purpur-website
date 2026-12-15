@@ -26,6 +26,9 @@
      50 % liegen, sonst kippt die Schrift auf schwarzem Foto in dunkles Blau:
      #9d00ff ergaebe dort #3b00ff, #d900ff ergibt #b300ff. */
   --artist: #d900ff;
+  /* Supporter-Bundle: Farben aus dem Asset-Paket */
+  --violett: #9d00ff;
+  --deep: #1b0026;
   --font-titel: "Mosher", "Arial Black", sans-serif;
   --font-text: "Furion", "Helvetica Neue", Arial, sans-serif;
   color-scheme: dark;
@@ -241,9 +244,62 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 .yourtag-neu { animation: tag-pop .26s cubic-bezier(.2, 1.4, .4, 1) both; }
 @keyframes tag-pop { from { scale: .7; opacity: 0; } }
 
-/* Mehr Luft ueber "long before it was a flag": die schraege Entry-Bahn
-   ragt oben in den Abschnitt hinein und fraes den Abstand sonst auf. */
-#manifesto { padding-top: clamp(150px, 15vw, 220px) !important; }
+/* ---------- Supporter-Bundle ---------- */
+/* Steht direkt unter Entry. Oben mehr Luft, weil die schraege Entry-Bahn
+   in den Abschnitt hineinragt. Freisteller sitzen auf --violett wie in den
+   Instagram-Slides des Asset-Pakets. */
+.bundle {
+  position: relative;
+  background: var(--deep);
+  color: var(--bone);
+  padding: clamp(150px, 15vw, 220px) clamp(16px, 4vw, 48px) clamp(80px, 10vw, 140px);
+}
+.bundle__kopf { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 4vw, 64px); margin-bottom: clamp(48px, 6vw, 88px); }
+.bundle__film { flex: 1 1 300px; max-width: 420px; }
+.bundle__film video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; background: var(--violett); transform: rotate(-2deg); }
+.bundle__text { flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.bundle__titel { margin: 0; font-size: clamp(48px, 7vw, 110px); line-height: 0.95; text-transform: uppercase; }
+.bundle__titel .duenn { font-weight: 100; }
+.bundle__titel .fett { font-weight: 900; }
+/* Tagline klein geschrieben (Vorgabe aus dem Asset-Paket), deshalb Furion:
+   Mosher kennt nur Versalien. */
+.bundle__tagline { margin: 0; font-size: clamp(26px, 3vw, 44px); font-weight: 200; line-height: 1.1; color: var(--hot); }
+.bundle__lead { margin: 0; max-width: 640px; font-size: 18px; line-height: 1.55; }
+.bundle__warum { margin: 0; max-width: 640px; font-size: 15px; font-weight: 300; line-height: 1.6; color: #d9cde6; }
+.bundle__kauf { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 4px; }
+.bundle__preis { font-size: 34px; font-weight: 800; line-height: 1; }
+.bundle__inkl { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #d9cde6; }
+.bundle__cta {
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: var(--hot);
+  color: var(--black);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform .15s ease;
+}
+.bundle__cta:hover, .bundle__cta:focus-visible { color: var(--black); transform: scale(1.04); }
+.bundle__hinweis { margin: 0; font-size: 13px; color: #b8a9c9; }
+
+.bundle__teile { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.teil { display: flex; flex-direction: column; gap: 6px; padding: 18px 18px 22px; background: var(--violett); color: var(--bone); }
+.teil__nr { font-family: var(--font-titel); font-size: 22px; line-height: 1; }
+.teil__bild { width: 100%; height: 200px; object-fit: contain; margin: 6px 0 14px; filter: drop-shadow(0 12px 18px rgba(27, 0, 38, .45)); }
+.teil__marke { font-family: var(--font-titel); font-size: 24px; line-height: 1; }
+.teil__name { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.teil__text { margin: 6px 0 0; font-size: 14px; line-height: 1.45; }
+.teil__alter { margin: 4px 0 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.teil__logo { margin-top: auto; padding-top: 16px; width: auto; height: 46px; max-width: 100%; object-fit: contain; object-position: left center; align-self: flex-start; }
+.bundle__partner { margin: 32px 0 0; text-align: center; font-size: 15px; font-weight: 300; color: #d9cde6; }
+.bundle__partner a { color: var(--bone); }
+.bundle__partner a:hover { color: var(--hot); }
+
+@media (max-width: 1100px) {
+  .bundle__teile { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 
 /* ---------- Entry als schraege Bahn ---------- */
 /* Der Abschnitt ist per Inline-Style gedreht, hatte aber keinen eigenen
@@ -365,7 +421,14 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
   #entry .tk { min-height: 0 !important; }
 
   /* Manifest */
-  #manifesto { padding: 132px 16px 72px !important; }
+  #manifesto { padding: 72px 16px !important; }
+
+  /* Supporter-Bundle: Teile als seitlich wischbare Reihe statt Raster */
+  .bundle { padding: 132px 16px 72px; }
+  .bundle__film { max-width: 320px; margin: 0 auto; }
+  .bundle__teile { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 0 16px 10px; scrollbar-width: none; }
+  .bundle__teile::-webkit-scrollbar { display: none; }
+  .teil { flex: 0 0 72%; scroll-snap-align: start; }
   /* Haende: Groesse und Ueberstand nach oben/unten bleiben wie im Original
      (das Motiv ist an Aermel und Unterarm gerade abgeschnitten -- nur weil es
      weit ueber den Abschnitt hinausragt, liegen diese Kanten ausserhalb).

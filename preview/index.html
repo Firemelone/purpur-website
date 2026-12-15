@@ -31,7 +31,7 @@
 <link rel="preload" href="assets/fonts/Mosher-Regular.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="assets/fonts/GCFurion-Thin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="assets/fonts/GCFurion-Black.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="tape.css?v=15" />
+<link rel="stylesheet" href="tape.css?v=16" />
 </head>
 <body>
 <div class="page" style="background: var(--ground); color: #ffffff; font-family: var(--font-text); font-weight: 400; min-height: 100vh; overflow: hidden">
@@ -234,6 +234,70 @@
       </a>
       
     </div>
+  </section>
+
+  <!-- Supporter-Bundle #2. Texte aus dem Asset-Paket (content.json),
+       Link oeffnet im Boothbunny-Shop direkt die Schnellansicht. -->
+  <section id="bundle" class="bundle" aria-labelledby="bundle-titel">
+    <div class="bundle__kopf">
+      <div class="bundle__film">
+        <video data-bg="1" src="Media/Tape/bundle/bundle-produktion.mp4" poster="Media/Tape/bundle/bundle-produktion-poster.webp" muted loop playsinline preload="none" width="720" height="960" aria-label="Production clip: laser engraving the PURPUR card cases and collector cards"></video>
+      </div>
+      <div class="bundle__text">
+        <h2 id="bundle-titel" class="bundle__titel"><span class="duenn">supporter</span> <span class="fett">bundle</span></h2>
+        <p class="bundle__tagline">need a gift for your favorite slut?</p>
+        <p class="bundle__lead">Your ticket for PURPUR #2 plus a box full of love from us and our friends: our engraved aluminium card case, a numbered violet collector card and goodies from three Berlin places we love.</p>
+        <p class="bundle__warum">PURPUR is independent. No investors, no sponsors calling the shots. Every bundle directly funds the next edition.</p>
+        <div class="bundle__kauf">
+          <span class="bundle__preis">50,- &euro;</span>
+          <span class="bundle__inkl">incl. ticket for 16.01.27</span>
+          <a class="bundle__cta" href="https://boothbunny.net/gear/#supporter-bundle-purpur">get your bundle &#8599;</a>
+        </div>
+        <p class="bundle__hinweis">Ticket by e-mail after purchase. The box is handed over in person at PURPUR on 16.01.27, no postal delivery.</p>
+      </div>
+    </div>
+    <ol class="bundle__teile" aria-label="What&rsquo;s in the bundle">
+      <li class="teil">
+        <span class="teil__nr">01</span>
+        <img class="teil__bild" src="Media/Tape/bundle/teil-case.webp" width="640" height="415" alt="PURPUR card cases in pink and matte black aluminium, laser engraved with the PURPUR logo" loading="lazy" decoding="async">
+        <span class="teil__marke">PURPUR</span>
+        <span class="teil__name">Case</span>
+        <p class="teil__text">Aluminium card and party case in black or pink, laser engraved by us. Logo outside, statement inside.</p>
+      </li>
+      <li class="teil">
+        <span class="teil__nr">02</span>
+        <img class="teil__bild" src="Media/Tape/bundle/teil-violet-card.webp" width="480" height="640" alt="Violet satin acrylic PURPUR collector card, engraved with the logo, a statement and its number" loading="lazy" decoding="async">
+        <span class="teil__marke">PURPUR</span>
+        <span class="teil__name">Violet card</span>
+        <p class="teil__text">Purple satin acrylic, engraved and numbered. The first card of your PURPUR collection.</p>
+      </li>
+      <li class="teil">
+        <span class="teil__nr">03</span>
+        <img class="teil__bild" src="Media/Tape/bundle/teil-other-nature-coupon.webp" width="498" height="640" alt="Other Nature coupon card with a colorful illustration of three people in a garden" loading="lazy" decoding="async">
+        <span class="teil__marke">Other Nature</span>
+        <span class="teil__name">10% coupon</span>
+        <p class="teil__text">A 10% coupon from our friends at Other Nature, Berlin&rsquo;s queer feminist and fully vegan sex shop collective.</p>
+        <img class="teil__logo" src="Media/Tape/bundle/logo-other-nature.webp" width="360" height="178" alt="" loading="lazy" decoding="async">
+      </li>
+      <li class="teil">
+        <span class="teil__nr">04</span>
+        <img class="teil__bild" src="Media/Tape/bundle/teil-eisenherz-postcards.webp" width="577" height="640" alt="A fanned stack of postcards from the Prinz Eisenherz bookstore" loading="lazy" decoding="async">
+        <span class="teil__marke">Prinz Eisenherz</span>
+        <span class="teil__name">Postcards</span>
+        <p class="teil__text">Postcards from Prinz Eisenherz, Berlin&rsquo;s queer bookstore in Sch&ouml;neberg since 1978.</p>
+        <img class="teil__logo" src="Media/Tape/bundle/logo-eisenherz.webp" width="360" height="105" alt="" loading="lazy" decoding="async">
+      </li>
+      <li class="teil">
+        <span class="teil__nr">05</span>
+        <img class="teil__bild" src="Media/Tape/bundle/teil-berliner-luft-shot.webp" width="197" height="640" alt="A small 0,02 l bottle of Berliner Luft peppermint liqueur" loading="lazy" decoding="async">
+        <span class="teil__marke">Berliner Luft</span>
+        <span class="teil__name">Shot 0,02 l</span>
+        <p class="teil__text">A shot of Berliner Luft, the city&rsquo;s classic peppermint liqueur. Cheers, it&rsquo;s on us.</p>
+        <p class="teil__alter">Contains alcohol. 18+ only.</p>
+        <img class="teil__logo" src="Media/Tape/bundle/logo-berliner-luft.webp" width="360" height="168" alt="" loading="lazy" decoding="async">
+      </li>
+    </ol>
+    <p class="bundle__partner">with love from <a href="https://www.other-nature.de/">Other Nature</a>, <a href="https://prinz-eisenherz.buchkatalog.de/">Prinz Eisenherz</a> and <a href="https://www.schilkin.de/">Berliner Luft</a></p>
   </section>
 
   <section id="manifesto" style="position: relative; overflow: hidden; padding: clamp(80px, 10vw, 140px) clamp(16px, 4vw, 48px); background: var(--hot); color: #0a0a0a">
