@@ -57,6 +57,12 @@ section[id] { scroll-margin-top: 72px; }
 /* ---------- Ladesequenz ---------- */
 .loader { position: fixed; inset: 0; z-index: 9999; background: var(--black); display: flex; align-items: center; justify-content: center; transition: opacity .5s ease; }
 .loader.is-out { opacity: 0; pointer-events: none; }
+/* Notbremse ohne JavaScript: Der Vorhang verschwindet nach spaetestens 5 s
+   von selbst, auch wenn tape.js nie ankommt (langsames Mobilnetz, haengender
+   Request, JS aus). Sonst bleibt die ganze Seite schwarz. */
+.loader { animation: pploadernotaus .5s ease 5s forwards; }
+@keyframes pploadernotaus { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .loader { display: none; } }
 .loader__stage { position: relative; width: 240px; height: 258px; }
 .loader__symbol { position: absolute; left: 40px; top: 49px; width: 160px; height: 160px; }
 .loader__full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; }

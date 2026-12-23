@@ -27,7 +27,10 @@
     document.documentElement.classList.remove("is-loading");
     onLoaded.forEach(function (fn) { fn(); });
   }
-  if (loader && !reduce) {
+  // Kommt tape.js erst spaet an, hat die CSS-Notbremse in tape.css den Vorhang
+  // schon ausgeblendet: dann nicht noch einmal das Scrollen sperren.
+  var spaet = window.performance && performance.now() > 4500;
+  if (loader && !reduce && !spaet) {
     document.documentElement.classList.add("is-loading");
     var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
     var pageLoaded = new Promise(function (r) {
@@ -36,7 +39,8 @@
     var choreo = new Promise(function (r) {
       setTimeout(function () { loader.classList.add("is-glitching"); setTimeout(r, 320); }, 480);
     });
-    var fallback = new Promise(function (r) { setTimeout(r, 4000); });
+    // Notbremse ab Seitenaufruf gerechnet, nicht ab Ausfuehrung von tape.js
+    var fallback = new Promise(function (r) { setTimeout(r, Math.max(0, 4000 - performance.now())); });
     Promise.race([Promise.all([fontsReady, pageLoaded, choreo]), fallback]).then(finishLoader);
   } else {
     if (loader) loader.remove();
