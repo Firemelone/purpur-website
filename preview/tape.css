@@ -270,9 +270,6 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 .bundle__titel { margin: 0; font-size: clamp(48px, 7vw, 110px); line-height: 0.95; text-transform: uppercase; }
 .bundle__titel .duenn { font-weight: 100; }
 .bundle__titel .fett { font-weight: 900; }
-/* Tagline klein geschrieben (Vorgabe aus dem Asset-Paket), deshalb Furion:
-   Mosher kennt nur Versalien. */
-.bundle__tagline { margin: 0; font-size: clamp(26px, 3vw, 44px); font-weight: 200; line-height: 1.1; color: var(--hot); }
 .bundle__lead { margin: 0; max-width: 640px; font-size: 18px; line-height: 1.55; }
 .bundle__warum { margin: 0; max-width: 640px; font-size: 15px; font-weight: 300; line-height: 1.6; color: #d9cde6; }
 .bundle__kauf { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 4px; }
