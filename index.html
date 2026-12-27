@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <!-- Bestaetigung fuer die Google Search Console. Muss dauerhaft stehen
      bleiben, sonst verfaellt sie. Kein Geheimnis: der Wert ist dazu da,
      oeffentlich ausgeliefert zu werden. -->
@@ -11,6 +10,7 @@
      statisch im <head> stehen, nicht per JavaScript -- sonst findet Meta
      sie nicht. Kein Geheimnis, wie der Google-Wert darueber. -->
 <meta name="facebook-domain-verification" content="b59k8yzbrgegqb3vcmdwoxxhwulnm6" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#5b12ff" />
 <title>PURPUR Berlin</title>
 <meta name="description" content="PURPUR. A queer subculture night in Berlin. 16.01.27, 22 to 06h, Mikropol at Nollendorfplatz. Transform into the purest version of yourself." />
@@ -38,7 +38,7 @@
 <link rel="preload" href="/assets/fonts/Mosher-Regular.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/assets/fonts/GCFurion-Thin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/assets/fonts/GCFurion-Black.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="/tape.css?v=18" />
+<link rel="stylesheet" href="/tape.css?v=22" />
 <script src="/assets/stats.js" defer></script>
 </head>
 <body>
@@ -53,6 +53,7 @@
     <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px" aria-label="Main">
       <a href="#lineup" style="text-decoration: none; color: #ffffff">Line-up</a>
       <a href="#manifesto" style="text-decoration: none; color: #ffffff">Manifesto</a>
+      <a href="#dresscode" style="text-decoration: none; color: #ffffff">Dresscode</a>
       <a href="#entry" style="text-decoration: none; color: #ffffff">Entry</a>
       <a href="https://ra.co/events/2568513" style="text-decoration: none; background: var(--hot); color: #0a0a0a; padding: 13px 18px; font-weight: 700">Tickets ↗</a>
     </nav>
@@ -68,15 +69,15 @@
         <p style="margin: 0; flex: 1 1 220px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.12; text-transform: uppercase"><span style="font-weight: 100">feel queer</span> <span style="font-weight: 900">subculture.</span> <span style="font-weight: 100">transform into the</span> <span style="font-family: var(--font-titel)">purest.</span></p>
       </div>
       <nav class="tl" aria-label="Tickets and links" style="transform: var(--t-hero-l1, translate(0)); display: flex; flex-direction: column; gap: 10px; max-width: 600px">
-        <a class="pill" href="https://ra.co/events/2568513" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 76px; padding: 12px 28px; box-sizing: border-box; border-radius: 999px; background: #0a0a0a; color: #ffffff; text-decoration: none">
+        <a class="pill" href="https://ra.co/events/2568513" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 76px; padding: 12px 28px; box-sizing: border-box; border-radius: 999px; background: var(--hot); color: #0a0a0a; text-decoration: none">
           <span style="font-family: var(--font-titel); font-size: 32px; line-height: 1">Tickets</span>
-          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--hot)">Resident Advisor ↗</span>
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #0a0a0a">Resident Advisor ↗</span>
         </a>
         <a class="pill" href="#bundle" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 58px; padding: 10px 28px; box-sizing: border-box; border-radius: 999px; background: #f3ece4; color: #0a0a0a; text-decoration: none">
           <span style="font-size: 17px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em">Supporter bundle</span>
           <span style="font-size: 13px; font-weight: 400"><span class="nur-breit">support us &amp; </span><span class="nur-mittel">get </span>exclusive items ↓</span>
         </a>
-        <a class="pill" href="https://t.me/purpurberlin" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 58px; padding: 10px 28px; box-sizing: border-box; border-radius: 999px; background: var(--hot); color: #0a0a0a; text-decoration: none">
+        <a class="pill" href="https://t.me/purpurberlin" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 58px; padding: 10px 28px; box-sizing: border-box; border-radius: 999px; background: #0a0a0a; color: #ffffff; text-decoration: none">
           <span style="font-size: 17px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em">Telegram</span>
           <span style="font-size: 13px; font-weight: 500">join our community ↗</span>
         </a>
@@ -95,7 +96,7 @@
         <img class="slide" src="/Media/Tape/leawonki-purp.webp" alt="Lea and Wonki: person in boots and tie leaning over another person, violet duotone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 40%">
         <img class="slide" src="/Media/Tape/latex-pinkpurp.webp" alt="Hooded portrait in pink and violet infrared" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 40%">
       </div>
-      <div style="position: absolute; left: -6%; right: -10%; top: 40%; transform: rotate(-7deg); background: #0a0a0a; color: #f3ece4; padding: 12px 0; display: flex; justify-content: center; align-items: center; gap: 18px; white-space: nowrap; overflow: hidden; font-family: var(--font-titel); font-size: 26px">
+      <div data-ticker="rechts" style="position: absolute; left: -6%; right: -10%; top: 40%; transform: rotate(-7deg); background: #0a0a0a; color: #f3ece4; padding: 12px 0; display: flex; justify-content: center; align-items: center; gap: 18px; white-space: nowrap; overflow: hidden; font-family: var(--font-titel); font-size: 26px">
         <span>16-01-27</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>PURPUR #2</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>BERLIN</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>16-01-27</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>PURPUR #2</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>BERLIN</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>16-01-27</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>PURPUR #2</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto"><span>BERLIN</span><img src="/Media/Logo_SVG/PURPUR-Symbol-Purple.svg" alt="" style="height: 26px; width: auto">
       </div>
       <div style="position: absolute; right: -8px; bottom: -40px; width: 210px; height: 210px; border-radius: 50%; background: var(--hot); color: #0a0a0a; transform: rotate(12deg); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center"><span style="font-size: 14px; font-weight: 300; text-transform: uppercase; letter-spacing: 0.1em">vol. 2</span>
@@ -106,7 +107,7 @@
     </div>
   </section>
 
-  <div style="position: relative; z-index: 3; background: #0a0a0a; color: #f3ece4; padding: 16px 0; transform: rotate(-1.5deg); margin: -56px -40px -36px; white-space: nowrap; overflow: hidden; font-size: 24px; text-transform: uppercase">
+  <div data-ticker="links" style="position: relative; z-index: 3; background: #0a0a0a; color: #f3ece4; padding: 16px 0; transform: rotate(-1.5deg); margin: -56px -40px -36px; white-space: nowrap; overflow: hidden; font-size: 24px; text-transform: uppercase">
     <span style="font-family: var(--font-titel)">Fetish</span> <span style="font-weight: 100">× gear ×</span> <span style="font-family: var(--font-titel)">Rubber</span> <span style="font-weight: 100">× femboy ×</span> <span style="font-family: var(--font-titel)">Tomboy</span> <span style="font-weight: 100">× drag ×</span> <span style="font-family: var(--font-titel)">Furry</span> <span style="font-weight: 100">× puppy ×</span> <span style="font-family: var(--font-titel)">FLINTA</span> <span style="font-weight: 100">× workwear ×</span> <span style="font-family: var(--font-titel)">Biker</span> <span style="font-weight: 100">× skin ×</span> <span style="font-family: var(--font-titel)">Gimps</span> <span style="font-weight: 100">× inbetweens ×</span>
   </div>
 
@@ -129,7 +130,7 @@
       <span style="font-family: var(--font-titel); font-size: 32px; padding: 10px 24px; border: 2px solid #ffffff; color: #ffffff; border-radius: 999px; transform: rotate(-2deg)">Fags</span>
       <span style="font-weight: 300; font-size: 28px; text-transform: uppercase; padding: 10px 22px; background: #f3ece4; color: #5b12ff; border-radius: 999px">Self-Made</span>
       <span style="font-weight: 900; font-style: oblique 12deg; font-size: 28px; text-transform: uppercase; padding: 10px 22px; background: #0a0a0a; color: #00ff9d; border-radius: 999px; transform: rotate(1deg)">Colorful</span>
-      <span style="font-weight: 100; font-style: oblique 12deg; font-size: 30px; text-transform: lowercase; padding: 10px 22px; border: 2px solid var(--hot); color: var(--hot); border-radius: 999px">ace</span>
+      <span style="font-weight: 300; font-style: oblique 12deg; font-size: 30px; text-transform: lowercase; padding: 10px 22px; border: 2px solid var(--hot); background: #0a0a0a; color: var(--hot); border-radius: 999px">ace</span>
       <span style="font-weight: 900; font-size: 28px; text-transform: uppercase; padding: 10px 22px; background: var(--hot); color: #0a0a0a; border-radius: 999px; transform: rotate(2deg)">horny</span>
       <span style="font-family: var(--font-titel); font-size: 32px; padding: 10px 24px; border: 2px solid #e2ff00; color: #e2ff00; border-radius: 999px">drags</span>
       <span style="font-weight: 300; font-size: 28px; text-transform: lowercase; padding: 10px 22px; background: #e2ff00; color: #0a0a0a; border-radius: 999px; transform: rotate(-1deg)">puppy</span>
@@ -176,20 +177,10 @@
         <span class="act__name" style="--em: 2.97">TKHN&Oslash;</span>
         <span class="act__info">groove &amp; hard techno</span>
       </a>
-      <a class="tl bb-card" href="https://boothbunny.net/" aria-label="Boothbunny" style="transform: var(--t-lineup-l4, translate(0)); position: relative; height: 380px; border: 1px solid #9d00ff; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px; color: inherit; text-decoration: none"><span style="mix-blend-mode: difference; font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(197, 139, 255)">RESIDENT &amp; CREATOR</span>
-        <span style="mix-blend-mode: difference; font-family: var(--font-titel); font-size: 40px; line-height: 1; margin-top: 8px; color: rgb(255, 255, 255)">Boothbunny</span>
-        <span style="mix-blend-mode: difference; margin-top: 8px; font-size: 14px; color: rgb(230, 220, 255)">Intro &amp; Closing</span>
+      <a class="tl bb-card" href="https://boothbunny.net/" aria-label="Boothbunny" style="transform: var(--t-lineup-l4, translate(0)); position: relative; height: 380px; border: 1px solid #9d00ff; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px; color: inherit; text-decoration: none"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(197, 139, 255)">RESIDENT &amp; CREATOR</span>
+        <span style="font-family: var(--font-titel); font-size: 40px; line-height: 1; margin-top: 8px; color: rgb(255, 255, 255)">Boothbunny</span>
+        <span style="margin-top: 8px; font-size: 14px; color: rgb(230, 220, 255)">Intro &amp; Closing</span>
       </a>
-    </div>
-  </section>
-
-  <section data-tilt="insight" style="padding: 0 clamp(16px, 4vw, 48px) clamp(80px, 10vw, 140px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-    <img class="tl" src="/Media/Tape/lea-purp.webp" alt="Person in shirt and tie on violet, raised hand" style="transform: var(--t-insight-l0, translate(0)); flex: 1 1 320px; min-width: 0; max-width: 460px; height: 560px; object-fit: cover; object-position: 50% 25%">
-    <div class="tl" style="transform: var(--t-insight-l1, translate(0)); flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-      <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #ffd2f4" data-decode="ins">Insight</span>
-      <p style="margin: 0; font-size: clamp(26px, 2.8vw, 42px); font-weight: 900; line-height: 1.1; text-transform: uppercase">“PURPUR, the new experience born from diverse fetish communities of Berlin, brings their signature queer, safe-space-first events to the scenes.”</p>
-      <p style="margin: 0; font-size: 18px; font-weight: 300; line-height: 1.6; max-width: 640px">PURPUR resembles not only a safe space for queer subcultures, but also a clear statement against the rising fascist, racist, misogynist and kink-shaming society. Simply said: we are anti-fxckface, but big supporters on consensual face fxck!</p>
-      <span style="font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em">Boothbunny, creator of PURPUR</span>
     </div>
   </section>
 
@@ -210,26 +201,339 @@
   </div>
   </section>
 
+  <!-- Dresscode: steht vor Entry, damit niemand mit "come as you really are"
+       woertlich in Jogginghose an der Tuer steht. Texte aus dem Design-Review,
+       Beispiele vor dem Livegang mit der Tuer abgleichen. -->
+  <section id="dresscode" class="dc" aria-labelledby="dc-titel">
+    <div class="pp-grain" aria-hidden="true"></div>
+    <p class="dc__motto">Come as a statement.</p>
+    <div class="dc__oben">
+      <div class="dc__kopf">
+        <h2 id="dc-titel" class="dc__titel"><span class="duenn">dress</span><span class="fett">code</span></h2>
+        <p class="dc__lead">Creative, fetish, self-made. Show creative skin or go fully covered. You don&rsquo;t need expensive gear, you need an idea.</p>
+      </div>
+    <div class="dc__listen">
+      <div class="dc__liste dc__liste--rein">
+        <h3 class="dc__zwischen">Gets you in</h3>
+        <ul>
+          <li><span aria-hidden="true">+</span> Rubber, leather, full gear</li>
+          <li><span aria-hidden="true">+</span> Fursuit, pup hood with a full look</li>
+          <li><span aria-hidden="true">+</span> Drag, cosplay, workwear, biker</li>
+          <li><span aria-hidden="true">+</span> Self-made, weird, one of a kind</li>
+        </ul>
+      </div>
+      <div class="dc__liste dc__liste--raus">
+        <h3 class="dc__zwischen">Stays outside</h3>
+        <ul>
+          <li><span aria-hidden="true">&times;</span> Casual wear</li>
+          <li><span aria-hidden="true">&times;</span> Just a harness and a jockstrap</li>
+          <li><span aria-hidden="true">&times;</span> &ldquo;I don&rsquo;t wanna feel part of this&rdquo; outfits</li>
+        </ul>
+      </div>
+    </div>
+    </div>
+    <!-- Scanner: bearbeitete Kachel, beim Hinscrollen faehrt einmal eine Scan-Linie
+         drueber und zeigt kurz das Original. Hover/Antippen deckt einzeln auf, die
+         Archetypen heben passende Kacheln hervor. Position je Kachel per --x/--y
+         (Desktop, Spaltenzahl in --spalten) und --mx/--my (Handy, 8 Spalten), gepackt von dc-build.py.
+         Quellen: 16_Macro_A / 17_Macro_B und eigene Fotos. -->
+    <div class="dcs" id="dc-scanner">
+      <div class="dcs__leiste" role="group" aria-label="Filter looks by archetype">
+        <span class="dcs__hinweis">decode your look</span>
+        <button type="button" class="dcs__filter" data-filter="partymonster" aria-pressed="false">Partymonster</button>
+        <button type="button" class="dcs__filter" data-filter="beast" aria-pressed="false">Beast</button>
+        <button type="button" class="dcs__filter" data-filter="diva" aria-pressed="false">Diva</button>
+        <button type="button" class="dcs__filter" data-filter="gearhead" aria-pressed="false">Gearhead</button>
+        <button type="button" class="dcs__filter" data-filter="skin" aria-pressed="false">Skin</button>
+        <button type="button" class="dcs__filter" data-filter="nude" aria-pressed="false">Nude</button>
+        <button type="button" class="dcs__filter" data-filter="creator" aria-pressed="false">Creator</button>
+      </div>
+      <div class="dcs__raster" style="--spalten:25;--zeilen:7;--mzeilen:22">
+        <button type="button" class="dcs__kachel" data-kat="creator beast" style="--x:1;--y:1;--w:1;--h:1;--mx:1;--my:1;--mw:1;--mh:1" aria-label="Collar Tie">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-collar-tie.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-collar-tie-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Collar Tie</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin partymonster" style="--x:2;--y:1;--w:2;--h:2;--mx:2;--my:1;--mw:2;--mh:2" aria-label="Crop Top">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-crop-top.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-crop-top-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Crop Top</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:4;--y:1;--w:2;--h:2;--mx:4;--my:1;--mw:2;--mh:2" aria-label="Goggle">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-goggle.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-goggle-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Goggle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead partymonster" style="--x:6;--y:1;--w:1;--h:2;--mx:6;--my:1;--mw:1;--mh:2" aria-label="Buckle Boot">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-buckle-boot.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-buckle-boot-orig.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Buckle Boot</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast gearhead" style="--x:7;--y:1;--w:3;--h:2;--mx:2;--my:3;--mw:3;--mh:2" aria-label="Puppy">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-pup-hood.webp?v=3" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-pup-hood-orig.webp?v=3" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Puppy</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin gearhead" style="--x:10;--y:1;--w:2;--h:2;--mx:7;--my:1;--mw:2;--mh:2" aria-label="PVC">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-harness.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-harness-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">PVC</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast" style="--x:12;--y:1;--w:2;--h:1;--mx:5;--my:3;--mw:2;--mh:1" aria-label="Leash">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-leash.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-leash-orig.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Leash</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast" style="--x:14;--y:1;--w:1;--h:2;--mx:1;--my:2;--mw:1;--mh:2" aria-label="Tail">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-tail.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-tail-orig.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Tail</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead partymonster" style="--x:15;--y:1;--w:2;--h:2;--mx:7;--my:3;--mw:2;--mh:2" aria-label="MX Goggle">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-mx-goggle.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-mx-goggle-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">MX Goggle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:17;--y:1;--w:2;--h:2;--mx:5;--my:4;--mw:2;--mh:2" aria-label="Neoprene Suit">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-neoprene.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-neoprene-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Neoprene Suit</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:19;--y:1;--w:2;--h:2;--mx:1;--my:5;--mw:2;--mh:2" aria-label="MX Helmets">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-helmets.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-helmets-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">MX Helmets</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin nude diva" style="--x:21;--y:1;--w:2;--h:2;--mx:3;--my:5;--mw:2;--mh:2" aria-label="Strap Harness">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-strap-harness.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-strap-harness-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Strap Harness</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:23;--y:1;--w:2;--h:2;--mx:7;--my:5;--mw:2;--mh:2" aria-label="Gas Mask">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-filter.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-filter-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Gas Mask</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster diva" style="--x:12;--y:2;--w:2;--h:2;--mx:5;--my:6;--mw:2;--mh:2" aria-label="Platform">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-platform.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-platform-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Platform</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="creator" style="--x:25;--y:1;--w:1;--h:1;--mx:1;--my:4;--mw:1;--mh:1" aria-label="Tie Rings">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-tie-rings.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-tie-rings-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Tie Rings</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva beast" style="--x:1;--y:2;--w:1;--h:2;--mx:1;--my:7;--mw:1;--mh:2" aria-label="Claws">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-claws.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-claws-orig.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Claws</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva creator" style="--x:25;--y:2;--w:1;--h:1;--mx:2;--my:7;--mw:1;--mh:1" aria-label="Makeup">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-drag-eye.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-drag-eye-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Makeup</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast" style="--x:2;--y:3;--w:1;--h:1;--mx:3;--my:7;--mw:1;--mh:1" aria-label="Paw">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-paw.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-paw-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Paw</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast creator" style="--x:3;--y:3;--w:2;--h:2;--mx:7;--my:7;--mw:2;--mh:2" aria-label="Fursuit">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-hyena-eye.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-hyena-eye-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fursuit</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="nude diva skin" style="--x:5;--y:3;--w:2;--h:3;--mx:2;--my:8;--mw:2;--mh:3" aria-label="Lace Garter">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-lace-garter.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-lace-garter-orig.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Lace Garter</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead creator" style="--x:7;--y:3;--w:2;--h:3;--mx:5;--my:8;--mw:2;--mh:3" aria-label="Suspension">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-suspension.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-suspension-orig.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Suspension</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="nude skin" style="--x:9;--y:3;--w:2;--h:2;--mx:7;--my:9;--mw:2;--mh:2" aria-label="Briefs">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-briefs.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-briefs-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Briefs</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:11;--y:3;--w:1;--h:2;--mx:4;--my:7;--mw:1;--mh:2" aria-label="Gimp">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-rubber-hood.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-rubber-hood-orig.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Gimp</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead beast" style="--x:14;--y:3;--w:2;--h:2;--mx:1;--my:11;--mw:2;--mh:2" aria-label="Race Jersey">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-jersey.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-jersey-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Race Jersey</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast skin" style="--x:16;--y:3;--w:2;--h:2;--mx:3;--my:11;--mw:2;--mh:2" aria-label="Paw Cuffs">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-paw-cuffs.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-paw-cuffs-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Paw Cuffs</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead skin beast" style="--x:18;--y:3;--w:2;--h:3;--mx:5;--my:11;--mw:2;--mh:3" aria-label="Plate Carrier">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-plate-carrier.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-plate-carrier-orig.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Plate Carrier</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead diva" style="--x:20;--y:3;--w:2;--h:3;--mx:7;--my:11;--mw:2;--mh:3" aria-label="Latex">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-latex.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-latex-orig.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Latex</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="nude beast partymonster" style="--x:22;--y:3;--w:2;--h:2;--mx:1;--my:13;--mw:2;--mh:2" aria-label="Horror">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-bunny.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-bunny-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Horror</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva skin" style="--x:24;--y:3;--w:1;--h:1;--mx:1;--my:9;--mw:1;--mh:1" aria-label="Lace">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-lace.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-lace-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Lace</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="creator skin" style="--x:1;--y:4;--w:2;--h:3;--mx:3;--my:13;--mw:2;--mh:3" aria-label="Cosplay">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-spider.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-spider-orig.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Cosplay</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin nude creator" style="--x:12;--y:4;--w:2;--h:2;--mx:5;--my:14;--mw:2;--mh:2" aria-label="Naked Tied">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-tie.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-tie-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Naked Tied</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="nude skin" style="--x:3;--y:5;--w:2;--h:3;--mx:7;--my:14;--mw:2;--mh:3" aria-label="Jock">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-jock.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-jock-orig.webp?v=3" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Jock</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva partymonster" style="--x:9;--y:5;--w:2;--h:1;--mx:1;--my:15;--mw:2;--mh:1" aria-label="Fan">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-fan.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-fan-orig.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fan</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast partymonster" style="--x:25;--y:3;--w:1;--h:2;--mx:4;--my:9;--mw:1;--mh:2" aria-label="Fur Legwarmer">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-fur-legwarmer.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-fur-legwarmer-orig.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fur Legwarmer</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster creator" style="--x:14;--y:5;--w:3;--h:3;--mx:1;--my:16;--mw:3;--mh:3" aria-label="Spikes">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-spikes.webp?v=3" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-spikes-orig.webp?v=3" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Spikes</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva gearhead" style="--x:22;--y:5;--w:3;--h:3;--mx:4;--my:16;--mw:3;--mh:3" aria-label="Latex Skirt">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-latex-skirt.webp?v=3" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-latex-skirt-orig.webp?v=3" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Latex Skirt</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:5;--y:6;--w:2;--h:2;--mx:7;--my:17;--mw:2;--mh:2" aria-label="Cuffs">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-cuffs.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-cuffs-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Cuffs</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster gearhead" style="--x:7;--y:6;--w:2;--h:2;--mx:1;--my:19;--mw:2;--mh:2" aria-label="MX Socks">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-mx-socks.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-mx-socks-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">MX Socks</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast" style="--x:9;--y:6;--w:2;--h:2;--mx:3;--my:19;--mw:2;--mh:2" aria-label="Latex Pup">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-latex-pup.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-latex-pup-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Latex Pup</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva skin" style="--x:24;--y:4;--w:1;--h:1;--mx:1;--my:10;--mw:1;--mh:1" aria-label="Lips">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-lips.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-lips-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Lips</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster diva" style="--x:11;--y:6;--w:3;--h:2;--mx:5;--my:19;--mw:3;--mh:2" aria-label="Holo Chain">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-holo-chain.webp?v=3" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-holo-chain-orig.webp?v=3" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Holo Chain</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:17;--y:6;--w:2;--h:2;--mx:1;--my:21;--mw:2;--mh:2" aria-label="Biker">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-biker.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-biker-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Biker</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead partymonster" style="--x:19;--y:6;--w:2;--h:1;--mx:3;--my:21;--mw:2;--mh:1" aria-label="Visor">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-visor.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-visor-orig.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Visor</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="creator partymonster" style="--x:20;--y:7;--w:2;--h:1;--mx:5;--my:21;--mw:2;--mh:2" aria-label="Balaclava">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/n-balaclava.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/n-balaclava-orig.webp?v=3" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Balaclava</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:11;--y:5;--w:1;--h:1;--mx:8;--my:19;--mw:1;--mh:1" aria-label="Harness Buckle">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-harness-buckle.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-harness-buckle-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Harness Buckle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:17;--y:5;--w:1;--h:1;--mx:8;--my:20;--mw:1;--mh:1" aria-label="MX Boot">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-mx-boot.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-mx-boot-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">MX Boot</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:25;--y:5;--w:1;--h:1;--mx:7;--my:21;--mw:1;--mh:1" aria-label="Leather Mask">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-leather-mask.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-leather-mask-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Leather Mask</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:1;--y:7;--w:2;--h:1;--mx:3;--my:22;--mw:2;--mh:1" aria-label="Belt Buckle">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-belt-buckle.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-belt-buckle-orig.webp?v=3" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Belt Buckle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast creator" style="--x:21;--y:6;--w:1;--h:1;--mx:8;--my:21;--mw:1;--mh:1" aria-label="Pup Hood">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-clown-nose.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-clown-nose-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Pup Hood</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin diva" style="--x:25;--y:6;--w:1;--h:2;--mx:8;--my:22;--mw:1;--mh:1" aria-label="Fishnet">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/a-fishnet.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/a-fishnet-orig.webp?v=3" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fishnet</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin" style="--x:19;--y:7;--w:1;--h:1;--mx:7;--my:22;--mw:1;--mh:1" aria-label="Mesh Strap">
+          <img class="dcs__bild" src="/Media/Tape/dresscode/b-mesh-strap.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="/Media/Tape/dresscode/b-mesh-strap-orig.webp?v=3" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Mesh Strap</span>
+        </button>
+      </div>
+      <p class="dcs__notiz">These are just inspirations. Your look can go way further, and it should.</p>
+    </div>
+    <div class="dc__fuss">
+      <p class="dc__frage"><strong>Not sure?</strong> Send us your look before the night. We&rsquo;d rather help than turn you away.</p>
+      <a class="dc__cta" href="https://t.me/purpurberlin">Ask on Telegram &#8599;</a>
+    </div>
+  </section>
+
   <section id="entry" style="padding: clamp(100px, 12vw, 170px) clamp(16px, 4vw, 48px); transform: rotate(-2deg); transform-origin: 50% 50%">
     <h2 style="margin: 0 0 40px; font-size: clamp(48px, 7vw, 110px); line-height: 0.95; text-transform: uppercase"><span style="font-weight: 100">en</span><span style="font-weight: 900">try</span></h2>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
       <a class="tk" href="https://ra.co/events/2568513" style="text-decoration: none; display: flex; flex-direction: column; gap: 16px; min-height: 320px; padding: 24px; background: #f3ece4; color: #0a0a0a; border-right: 3px dashed var(--ground); box-sizing: border-box">
         <span style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: #0a0a0a">A / Regular</span>
-        <span style="font-family: var(--font-titel); font-size: 34px; line-height: 1">EARLY BIRD</span>
-        <span style="font-size: 15px; font-weight: 400; line-height: 1.5">Reduced entry for early lovers of PURPUR #2.</span>
+        <span style="font-family: var(--font-titel); font-size: 34px; line-height: 1">2nd release</span>
+        <span style="font-size: 15px; font-weight: 400; line-height: 1.5">One night, five acts, 22 to 06h. The price goes up with the next release.</span>
         <div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
-          <span style="font-size: 20px; font-weight: 700">12,- €</span>
+          <span style="font-size: 20px; font-weight: 700">15,- € <span style="font-size: 13px; font-weight: 500">until 31.12.</span></span>
           <span style="text-decoration: none; padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; background: #0a0a0a; color: #ffffff">RA ↗</span>
         </div>
       </a>
       <a class="tk" href="https://boothbunny.net/gear/#supporter-bundle-purpur" style="text-decoration: none; display: flex; flex-direction: column; gap: 16px; min-height: 320px; padding: 24px; background: #0a0a0a; color: #f3ece4; box-sizing: border-box">
         <span style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: var(--hot)">B / Supporter</span>
         <span style="font-family: var(--font-titel); font-size: 34px; line-height: 1">Supporter bundle</span>
-        <span style="font-size: 15px; font-weight: 400; line-height: 1.5">+ A special PURPUR item<br>+ Goodies from local queer shops<br>+ Guest list for the next PURPUR<br>+ A limited acrylic PURPUR supporter card<span style="display: block; margin-top: 10px">Pick up at your next PURPUR. You keep us independent with your support.</span></span>
+        <span style="font-size: 15px; font-weight: 400; line-height: 1.5">+ Your ticket for 16.01.27<br>+ Engraved PURPUR case<br>+ Numbered Violet Card<br>+ Goodies from Other Nature, Prinz Eisenherz and Berliner Luft<span style="display: block; margin-top: 10px">Pick up your box at PURPUR on 16.01.27. You keep us independent.</span></span>
         <div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px">
           <span style="font-size: 20px; font-weight: 700">50,- €</span>
           <span style="text-decoration: none; padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; background: var(--hot); color: #0a0a0a">Shop ↗</span>
         </div>
+        <span class="tk__via">Sold via the Boothbunny shop</span>
       </a>
       <a class="tk" href="https://t.me/purpurberlin" style="text-decoration: none; display: flex; flex-direction: column; gap: 16px; min-height: 320px; padding: 24px; background: #f3ece4; color: #0a0a0a; border-right: 3px dashed var(--ground); box-sizing: border-box">
         <span style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: #0a0a0a">C / Community</span>
@@ -242,6 +546,16 @@
       </a>
       
     </div>
+    <dl class="tuer" aria-label="Door info">
+      <div><dt>Where</dt><dd>Mikropol, Nollendorfplatz 5, 10777 Berlin</dd></div>
+      <div><dt>When</dt><dd>16.01.27, 22 to 06h</dd></div>
+      <div><dt>Age</dt><dd>18+</dd></div>
+      <div><dt>Hosts</dt><dd>Raven Van Krueger &amp; Boothbunny</dd></div>
+      <div><dt>Box office</dt><dd>Limited tickets at the door</dd></div>
+      <div><dt>Phones</dt><dd>Lenses get sealed at the entrance</dd></div>
+      <div><dt>Hutch</dt><dd>Our play and relax area</dd></div>
+      <div><dt>Awareness</dt><dd>Look for the pink vests</dd></div>
+    </dl>
   </section>
 
   <!-- Supporter-Bundle #2. Texte aus dem Asset-Paket (content.json),
@@ -259,8 +573,9 @@
           <span class="bundle__preis">50,- &euro;</span>
           <span class="bundle__inkl">incl. ticket for 16.01.27</span>
           <a class="bundle__cta" href="https://boothbunny.net/gear/#supporter-bundle-purpur">get your bundle &#8599;</a>
+          <span class="bundle__via">Sold via the Boothbunny shop</span>
         </div>
-        <p class="bundle__hinweis">Ticket by e-mail after purchase. The box is handed over in person at PURPUR on 16.01.27, no postal delivery.</p>
+        <p class="bundle__hinweis">Your ticket link follows by e-mail a few days before the event. The box is handed over in person at PURPUR on 16.01.27, no postal delivery.</p>
       </div>
     </div>
     <ol class="bundle__teile" aria-label="What&rsquo;s in the bundle">
@@ -273,7 +588,7 @@
       </li>
       <li class="teil">
         <span class="teil__nr">02</span>
-        <img class="teil__bild" src="/Media/Tape/bundle/teil-violet-card.webp" width="480" height="640" alt="Violet satin acrylic PURPUR collector card, engraved with the logo, a statement and its number" loading="lazy" decoding="async">
+        <img class="teil__bild" src="/Media/Tape/bundle/teil-violet-card.webp?v=2" width="480" height="640" alt="Violet satin acrylic PURPUR collector card, engraved with the logo, a statement and its number" loading="lazy" decoding="async">
         <span class="teil__marke">PURPUR</span>
         <span class="teil__name">Violet card</span>
         <p class="teil__text">Purple satin acrylic, engraved and numbered. The first card of your PURPUR collection.</p>
@@ -353,6 +668,6 @@
     <p style="flex-basis: 100%; margin: 8px 0 0; font-size: 12px; font-weight: 100; letter-spacing: 0.08em; line-height: 1.6; color: #f3ece4; text-align: start">Photos © Velo (<a href="https://instagram.com/velo_doggo" style="color: rgb(243, 236, 228)">@velo_doggo</a>) <br><span style="letter-spacing: 0.96px">© </span>Sharky (<a href="https://instagram.com/gear.sharky" style="color: rgb(243, 236, 228)">@gear.sharky</a>).<br></p>
   </footer>
 </div>
-<script src="/tape.js?v=8" defer></script>
+<script src="/tape.js?v=11" defer></script>
 </body>
 </html>
