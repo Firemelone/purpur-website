@@ -48,6 +48,51 @@
   }
 
   // ---------------------------------------------------------------------------
+  // Laufbaender: Inhalt so oft wiederholen, dass ein Satz breiter als das Band
+  // ist, dann den Satz verdoppeln und die Spur um die Haelfte verschieben --
+  // so laeuft das Band nahtlos und fuellt auch breite Bildschirme.
+  // ---------------------------------------------------------------------------
+  function ticker(band) {
+    if (band.hasAttribute("data-laeuft")) return;
+    var satz = document.createElement("div");
+    satz.className = "ticker__satz";
+    while (band.firstChild) satz.appendChild(band.firstChild);
+    var spur = document.createElement("div");
+    spur.className = "ticker__spur";
+    // Ein Flex-Band (Datumsband) behaelt Abstand und Ausrichtung seiner
+    // Kinder; im Textband (Begriffe) bleiben die Leerzeichen dazwischen.
+    var cs = getComputedStyle(band);
+    if (cs.display.indexOf("flex") > -1) {
+      var luecke = cs.columnGap && cs.columnGap !== "normal" ? cs.columnGap : "0px";
+      satz.style.display = "flex";
+      satz.style.gap = luecke;
+      satz.style.paddingRight = luecke;
+    } else {
+      satz.style.display = "block";
+      satz.style.paddingRight = "0.3em";
+    }
+    spur.appendChild(satz);
+    band.appendChild(spur);
+    band.setAttribute("data-laeuft", "");
+    var vorlage = Array.prototype.slice.call(satz.childNodes);
+    var bandBreite = band.getBoundingClientRect().width || window.innerWidth;
+    var runden = 0;
+    while (satz.getBoundingClientRect().width < bandBreite * 1.1 && runden < 12) {
+      satz.appendChild(document.createTextNode(" "));
+      vorlage.forEach(function (n) { satz.appendChild(n.cloneNode(true)); });
+      runden++;
+    }
+    var kopie = satz.cloneNode(true);
+    kopie.setAttribute("aria-hidden", "true");
+    spur.appendChild(kopie);
+    // gleichmaessiges Tempo: ca. 60 px pro Sekunde, egal wie lang der Satz ist
+    var breite = satz.getBoundingClientRect().width;
+    spur.style.setProperty("--ticker-dauer", Math.max(12, breite / 60).toFixed(1) + "s");
+  }
+  function alleTicker() { document.querySelectorAll("[data-ticker]").forEach(ticker); }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(alleTicker); else alleTicker();
+
+  // ---------------------------------------------------------------------------
   // Navigation erscheint erst, wenn der Hero durchgescrollt ist
   // ---------------------------------------------------------------------------
   var nav = document.getElementById("nav");
