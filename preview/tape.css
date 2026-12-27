@@ -569,6 +569,9 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
   .dc__oben .dc__listen { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* Titel kleiner, damit er neben den Listen nicht hineinlaeuft */
   .dc__oben .dc__titel { font-size: clamp(56px, 5.4vw, 104px); }
+  /* Lead naeher an den Titel, damit er auf Hoehe der Listenzeilen sitzt */
+  .dc__oben .dc__kopf { gap: 0; }
+  .dc__oben .dc__lead { margin-top: 2px; }
 }
 .dcs { margin: 0 0 clamp(40px, 5vw, 64px); }
 .dcs__leiste { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; }
@@ -582,7 +585,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 .dcs__filter[aria-pressed="true"] { background: var(--black); color: var(--acid); }
 .dcs__raster {
   position: relative; display: grid; gap: 4px; padding: 4px; background: var(--black); overflow: hidden;
-  grid-template-columns: repeat(22, minmax(0, 1fr)); aspect-ratio: 22 / var(--zeilen);
+  grid-template-columns: repeat(var(--spalten), minmax(0, 1fr)); aspect-ratio: var(--spalten) / var(--zeilen);
 }
 .dcs__kachel {
   position: relative; padding: 0; border: 0; margin: 0; background: var(--black); overflow: hidden; cursor: pointer;
