@@ -93,6 +93,63 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(alleTicker); else alleTicker();
 
   // ---------------------------------------------------------------------------
+  // Dresscode-Scanner: Filter, Antippen, Scan-Linie, Sprung von den Pillen
+  // ---------------------------------------------------------------------------
+  var scanner = document.getElementById("dc-scanner");
+  if (scanner) {
+    var kacheln = Array.prototype.slice.call(scanner.querySelectorAll(".dcs__kachel"));
+    var filterKnoepfe = Array.prototype.slice.call(scanner.querySelectorAll(".dcs__filter"));
+    var setzeFilter = function (f) {
+      filterKnoepfe.forEach(function (k) { k.setAttribute("aria-pressed", String(k.getAttribute("data-filter") === f)); });
+      scanner.classList.toggle("hat-filter", !!f);
+      kacheln.forEach(function (k) {
+        k.classList.toggle("is-treffer", !!f && (" " + k.getAttribute("data-kat") + " ").indexOf(" " + f + " ") > -1);
+      });
+    };
+    filterKnoepfe.forEach(function (k) {
+      k.addEventListener("click", function () {
+        var f = k.getAttribute("data-filter");
+        setzeFilter(k.getAttribute("aria-pressed") === "true" ? null : f);
+      });
+    });
+    // Antippen (vor allem Handy): eine Kachel offen, erneutes Tippen schliesst
+    kacheln.forEach(function (k) {
+      k.addEventListener("click", function () {
+        var war = k.classList.contains("is-offen");
+        kacheln.forEach(function (x) { x.classList.remove("is-offen"); });
+        if (!war) k.classList.add("is-offen");
+      });
+    });
+    // Einmaliger Scan beim ersten Hinscrollen
+    if ("IntersectionObserver" in window) {
+      var scanIO = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          scanIO.disconnect();
+          whenLoaded(function () { scanner.classList.add("is-scan"); });
+        });
+      }, { threshold: 0.35 });
+      scanIO.observe(scanner.querySelector(".dcs__raster"));
+    }
+    // Pillen bei "who we are" springen mit passendem Filter zum Dresscode
+    var pillenZiel = { gearheads: "gear", furballs: "fur", hounds: "fur", puppy: "fur", queens: "drag", drags: "drag", "self-made": "selfmade" };
+    document.querySelectorAll("#who span").forEach(function (sp) {
+      var f = pillenZiel[(sp.textContent || "").trim().toLowerCase()];
+      if (!f) return;
+      sp.setAttribute("data-dc-ziel", f);
+      sp.setAttribute("role", "link");
+      sp.setAttribute("tabindex", "0");
+      sp.setAttribute("title", "See the look in our dresscode");
+      var los = function () {
+        setzeFilter(f);
+        document.getElementById("dresscode").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+      };
+      sp.addEventListener("click", los);
+      sp.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); los(); } });
+    });
+  }
+
+  // ---------------------------------------------------------------------------
   // Navigation erscheint erst, wenn der Hero durchgescrollt ist
   // ---------------------------------------------------------------------------
   var nav = document.getElementById("nav");
