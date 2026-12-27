@@ -93,7 +93,7 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(alleTicker); else alleTicker();
 
   // ---------------------------------------------------------------------------
-  // Dresscode-Scanner: Filter, Antippen, Scan-Linie, Sprung von den Pillen
+  // Dresscode-Scanner: Filter, Antippen, Scan-Linie
   // ---------------------------------------------------------------------------
   var scanner = document.getElementById("dc-scanner");
   if (scanner) {
@@ -126,27 +126,16 @@
         es.forEach(function (e) {
           if (!e.isIntersecting) return;
           scanIO.disconnect();
-          whenLoaded(function () { scanner.classList.add("is-scan"); });
+          whenLoaded(function () {
+            // Verzoegerung je Kachel aus ihrer echten Lage im Raster (Desktop/Handy verschieden)
+            var r = scanner.querySelector(".dcs__raster"), hoehe = r.offsetHeight || 1;
+            kacheln.forEach(function (k) { k.style.setProperty("--scan", (k.offsetTop / hoehe).toFixed(3)); });
+            scanner.classList.add("is-scan");
+          });
         });
       }, { threshold: 0.35 });
       scanIO.observe(scanner.querySelector(".dcs__raster"));
     }
-    // Pillen bei "who we are" springen mit passendem Filter zum Dresscode
-    var pillenZiel = { gearheads: "gear", furballs: "fur", hounds: "fur", puppy: "fur", queens: "drag", drags: "drag", "self-made": "selfmade" };
-    document.querySelectorAll("#who span").forEach(function (sp) {
-      var f = pillenZiel[(sp.textContent || "").trim().toLowerCase()];
-      if (!f) return;
-      sp.setAttribute("data-dc-ziel", f);
-      sp.setAttribute("role", "link");
-      sp.setAttribute("tabindex", "0");
-      sp.setAttribute("title", "See the look in our dresscode");
-      var los = function () {
-        setzeFilter(f);
-        document.getElementById("dresscode").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
-      };
-      sp.addEventListener("click", los);
-      sp.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); los(); } });
-    });
   }
 
   // ---------------------------------------------------------------------------

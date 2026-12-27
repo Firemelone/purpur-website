@@ -561,6 +561,15 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 }
 
 /* ---------- Dresscode-Scanner ---------- */
+.dc__motto { margin-bottom: clamp(20px, 3vw, 36px); }
+.dc__oben { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(32px, 4vw, 48px); margin-bottom: clamp(40px, 5vw, 64px); }
+.dc__oben .dc__kopf { margin-bottom: 0; }
+@media (min-width: 1100px) {
+  .dc__oben { grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); align-items: start; }
+  .dc__oben .dc__listen { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Titel kleiner, damit er neben den Listen nicht hineinlaeuft */
+  .dc__oben .dc__titel { font-size: clamp(56px, 5.4vw, 104px); }
+}
 .dcs { margin: 0 0 clamp(40px, 5vw, 64px); }
 .dcs__leiste { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; }
 .dcs__hinweis { margin-right: 8px; font-family: var(--font-titel); font-size: 22px; text-transform: uppercase; }
@@ -571,20 +580,22 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 }
 .dcs__filter:hover { transform: scale(1.04); }
 .dcs__filter[aria-pressed="true"] { background: var(--black); color: var(--acid); }
-.dcs__raster { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.dcs__collage { position: relative; aspect-ratio: 3 / 4; background: var(--black); overflow: hidden; }
+.dcs__raster {
+  position: relative; display: grid; gap: 4px; padding: 4px; background: var(--black); overflow: hidden;
+  grid-template-columns: repeat(22, minmax(0, 1fr)); aspect-ratio: 22 / var(--zeilen);
+}
 .dcs__kachel {
-  position: absolute; padding: 0; border: 0; margin: 0; background: var(--black);
-  overflow: hidden; cursor: pointer; transition: opacity .35s ease, filter .35s ease;
+  position: relative; padding: 0; border: 0; margin: 0; background: var(--black); overflow: hidden; cursor: pointer;
+  grid-column: var(--x) / span var(--w); grid-row: var(--y) / span var(--h);
+  transition: opacity .35s ease, filter .35s ease;
 }
 .dcs__kachel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .dcs__orig { opacity: 0; transition: opacity .25s ease; }
 .dcs__name {
-  position: absolute; left: 6px; bottom: 6px; z-index: 1; padding: 3px 7px;
-  background: var(--black); color: var(--acid); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
-  opacity: 0; transform: translateY(4px); transition: opacity .2s, transform .2s; pointer-events: none; max-width: calc(100% - 12px); line-height: 1.2;
+  position: absolute; left: 4px; bottom: 4px; z-index: 1; padding: 3px 6px;
+  background: var(--black); color: var(--acid); font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+  opacity: 0; transform: translateY(4px); transition: opacity .2s, transform .2s; pointer-events: none; max-width: calc(100% - 8px); line-height: 1.2;
 }
-/* Aufdecken: Hover, Fokus, Antippen (is-offen) und aktiver Filter */
 .dcs__kachel:hover .dcs__orig, .dcs__kachel:focus-visible .dcs__orig, .dcs__kachel.is-offen .dcs__orig,
 .dcs.hat-filter .dcs__kachel.is-treffer .dcs__orig { opacity: 1; }
 .dcs__kachel:hover .dcs__name, .dcs__kachel:focus-visible .dcs__name, .dcs__kachel.is-offen .dcs__name,
@@ -593,25 +604,23 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 .dcs.hat-filter .dcs__kachel:not(.is-treffer) { opacity: .18; filter: grayscale(1); }
 
 /* Scan-Linie: faehrt einmal von oben nach unten, jede Kachel zeigt ihr
-   Original, wenn die Linie ihre Oberkante erreicht (--y = Anteil von oben). */
-.dcs__collage::after {
+   Original, wenn die Linie ihre Oberkante erreicht (--scan = Anteil von oben, setzt tape.js). */
+.dcs__raster::after {
   content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; z-index: 3; pointer-events: none;
   background: var(--acid); box-shadow: 0 0 18px 4px rgba(226, 255, 0, .7); opacity: 0;
 }
-.dcs.is-scan .dcs__collage::after { animation: dcs-linie 2.4s cubic-bezier(.45, 0, .55, 1) 1 both; }
-.dcs.is-scan .dcs__orig { animation: dcs-zeigen .9s ease calc(var(--y) * 2.4s) 1; }
+.dcs.is-scan .dcs__raster::after { animation: dcs-linie 2.4s cubic-bezier(.45, 0, .55, 1) 1 both; }
+.dcs.is-scan .dcs__orig { animation: dcs-zeigen .9s ease calc(var(--scan) * 2.4s) 1; }
 @keyframes dcs-linie { 0% { top: 0; opacity: 1; } 96% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
 @keyframes dcs-zeigen { 0%, 100% { opacity: 0; } 15%, 60% { opacity: 1; } }
 
-/* Pillen bei "who we are", die zum passenden Filter springen */
-[data-dc-ziel] { cursor: pointer; }
-[data-dc-ziel]:hover { filter: brightness(1.12); }
 
 @media (prefers-reduced-motion: reduce) {
-  .dcs.is-scan .dcs__collage::after, .dcs.is-scan .dcs__orig { animation: none; }
+  .dcs.is-scan .dcs__raster::after, .dcs.is-scan .dcs__orig { animation: none; }
 }
 @media (max-width: 760px) {
-  .dcs__raster { grid-template-columns: minmax(0, 1fr); }
+  .dcs__raster { grid-template-columns: repeat(8, minmax(0, 1fr)); aspect-ratio: 8 / var(--mzeilen); gap: 3px; padding: 3px; }
+  .dcs__kachel { grid-column: var(--mx) / span var(--w); grid-row: var(--my) / span var(--h); }
   .dcs__hinweis { flex-basis: 100%; }
   .dcs__filter { padding: 8px 12px; font-size: 12px; }
   .dcs__name { font-size: 10px; left: 4px; bottom: 4px; }

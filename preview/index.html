@@ -31,7 +31,7 @@
 <link rel="preload" href="assets/fonts/Mosher-Regular.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="assets/fonts/GCFurion-Thin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="assets/fonts/GCFurion-Black.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="tape.css?v=20" />
+<link rel="stylesheet" href="tape.css?v=21" />
 </head>
 <body>
 <div class="page" style="background: var(--ground); color: #ffffff; font-family: var(--font-text); font-weight: 400; min-height: 100vh; overflow: hidden">
@@ -198,206 +198,12 @@
        Beispiele vor dem Livegang mit der Tuer abgleichen. -->
   <section id="dresscode" class="dc" aria-labelledby="dc-titel">
     <div class="pp-grain" aria-hidden="true"></div>
-    <div class="dc__kopf">
-      <h2 id="dc-titel" class="dc__titel"><span class="duenn">dress</span><span class="fett">code</span></h2>
-      <p class="dc__motto">Come as a statement.</p>
-      <p class="dc__lead">Creative, fetish, self-made. Show creative skin or go fully covered. You don&rsquo;t need expensive gear, you need an idea.</p>
-    </div>
-    <!-- Scanner: bearbeitete Kachel, beim Hinscrollen faehrt einmal eine Scan-Linie
-         drueber und zeigt kurz das Original. Hover/Antippen deckt einzeln auf,
-         die Filter heben eine Kategorie hervor. Kacheln aus 16_Macro_A / 17_Macro_B. -->
-    <div class="dcs" id="dc-scanner">
-      <div class="dcs__leiste" role="group" aria-label="Filter looks by category">
-        <span class="dcs__hinweis">decode your look</span>
-        <button type="button" class="dcs__filter" data-filter="rubber" aria-pressed="false">Rubber</button>
-        <button type="button" class="dcs__filter" data-filter="leather" aria-pressed="false">Leather</button>
-        <button type="button" class="dcs__filter" data-filter="gear" aria-pressed="false">Gear</button>
-        <button type="button" class="dcs__filter" data-filter="fur" aria-pressed="false">Fur</button>
-        <button type="button" class="dcs__filter" data-filter="drag" aria-pressed="false">Drag</button>
-        <button type="button" class="dcs__filter" data-filter="selfmade" aria-pressed="false">Self-made</button>
+    <p class="dc__motto">Come as a statement.</p>
+    <div class="dc__oben">
+      <div class="dc__kopf">
+        <h2 id="dc-titel" class="dc__titel"><span class="duenn">dress</span><span class="fett">code</span></h2>
+        <p class="dc__lead">Creative, fetish, self-made. Show creative skin or go fully covered. You don&rsquo;t need expensive gear, you need an idea.</p>
       </div>
-      <div class="dcs__raster">
-      <div class="dcs__collage" data-collage="a">
-        <button type="button" class="dcs__kachel" data-kat="leather selfmade" style="left:0.000%;top:0.000%;width:49.733%;height:37.300%;--y:0.000" aria-label="Spikes">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-spikes.webp" width="597" height="597" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-spikes-orig.webp" width="597" height="597" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Spikes</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:50.267%;top:0.000%;width:32.800%;height:24.800%;--y:0.000" aria-label="Goggle">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-goggle.webp" width="394" height="397" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-goggle-orig.webp" width="394" height="397" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Goggle</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="drag" style="left:83.600%;top:0.000%;width:16.400%;height:12.300%;--y:0.000" aria-label="Lips">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-lips.webp" width="197" height="197" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-lips-orig.webp" width="197" height="197" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Lips</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="fur" style="left:83.600%;top:12.700%;width:16.400%;height:12.100%;--y:0.127" aria-label="Fangs">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-fangs.webp" width="197" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-fangs-orig.webp" width="197" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Fangs</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="leather" style="left:50.267%;top:25.200%;width:16.133%;height:12.100%;--y:0.252" aria-label="Leather Mask">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-leather-mask.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-leather-mask-orig.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Leather Mask</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:66.933%;top:25.200%;width:33.067%;height:12.100%;--y:0.252" aria-label="Visor">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-visor.webp" width="397" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-visor-orig.webp" width="397" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Visor</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="fur" style="left:0.000%;top:37.700%;width:16.400%;height:24.600%;--y:0.377" aria-label="Tail">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-tail.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-tail-orig.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Tail</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="leather" style="left:16.933%;top:37.700%;width:32.800%;height:24.600%;--y:0.377" aria-label="Harness">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-harness.webp" width="394" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-harness-orig.webp" width="394" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Harness</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="fur" style="left:50.267%;top:37.700%;width:32.800%;height:24.600%;--y:0.377" aria-label="Hyena Eye">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-hyena-eye.webp" width="394" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-hyena-eye-orig.webp" width="394" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Hyena Eye</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="drag selfmade" style="left:83.600%;top:37.700%;width:16.400%;height:24.600%;--y:0.377" aria-label="Lace">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-lace.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-lace-orig.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Lace</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:0.000%;top:62.700%;width:33.067%;height:12.100%;--y:0.627" aria-label="Belt Buckle">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-belt-buckle.webp" width="397" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-belt-buckle-orig.webp" width="397" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Belt Buckle</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="drag" style="left:33.600%;top:62.700%;width:16.133%;height:12.100%;--y:0.627" aria-label="Drag Eye">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-drag-eye.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-drag-eye-orig.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Drag Eye</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="selfmade" style="left:50.267%;top:62.700%;width:49.733%;height:24.600%;--y:0.627" aria-label="Holo Chain">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-holo-chain.webp" width="597" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-holo-chain-orig.webp" width="597" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Holo Chain</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="drag" style="left:0.000%;top:75.200%;width:16.400%;height:24.800%;--y:0.752" aria-label="Fishnet">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-fishnet.webp" width="197" height="397" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-fishnet-orig.webp" width="197" height="397" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Fishnet</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="drag selfmade" style="left:16.933%;top:75.200%;width:32.800%;height:24.800%;--y:0.752" aria-label="Platform">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-platform.webp" width="394" height="397" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-platform-orig.webp" width="394" height="397" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Platform</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="selfmade" style="left:50.267%;top:87.700%;width:16.133%;height:12.300%;--y:0.877" aria-label="Tie Rings">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-tie-rings.webp" width="194" height="197" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-tie-rings-orig.webp" width="194" height="197" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Tie Rings</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="drag" style="left:66.933%;top:87.700%;width:33.067%;height:12.300%;--y:0.877" aria-label="Fan">
-          <img class="dcs__bild" src="Media/Tape/dresscode/a-fan.webp" width="397" height="197" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/a-fan-orig.webp" width="397" height="197" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Fan</span>
-        </button>
-      </div>
-      <div class="dcs__collage" data-collage="b">
-        <button type="button" class="dcs__kachel" data-kat="rubber" style="left:0.000%;top:0.000%;width:33.067%;height:24.800%;--y:0.000" aria-label="Latex Pup">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-latex-pup.webp" width="397" height="397" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-latex-pup-orig.webp" width="397" height="397" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Latex Pup</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="selfmade" style="left:33.600%;top:0.000%;width:16.133%;height:12.300%;--y:0.000" aria-label="Clown Nose">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-clown-nose.webp" width="194" height="197" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-clown-nose-orig.webp" width="194" height="197" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Clown Nose</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="leather fur" style="left:50.267%;top:0.000%;width:49.733%;height:24.800%;--y:0.000" aria-label="Pup Hood">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-pup-hood.webp" width="597" height="397" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-pup-hood-orig.webp" width="597" height="397" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Pup Hood</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="selfmade" style="left:33.600%;top:12.700%;width:16.133%;height:12.100%;--y:0.127" aria-label="Collar Tie">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-collar-tie.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-collar-tie-orig.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Collar Tie</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:0.000%;top:25.200%;width:16.400%;height:12.100%;--y:0.252" aria-label="Lilac Goggle">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-lilac-goggle.webp" width="197" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-lilac-goggle-orig.webp" width="197" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Lilac Goggle</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear rubber" style="left:16.933%;top:25.200%;width:32.800%;height:24.600%;--y:0.252" aria-label="Filter">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-filter.webp" width="394" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-filter-orig.webp" width="394" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Filter</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="leather" style="left:50.267%;top:25.200%;width:16.133%;height:24.600%;--y:0.252" aria-label="Buckle Boot">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-buckle-boot.webp" width="194" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-buckle-boot-orig.webp" width="194" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Buckle Boot</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:66.933%;top:25.200%;width:33.067%;height:24.600%;--y:0.252" aria-label="MX Goggle">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-mx-goggle.webp" width="397" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-mx-goggle-orig.webp" width="397" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">MX Goggle</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="fur" style="left:0.000%;top:37.700%;width:16.400%;height:24.600%;--y:0.377" aria-label="Fur Legwarmer">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-fur-legwarmer.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-fur-legwarmer-orig.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Fur Legwarmer</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="rubber" style="left:16.933%;top:50.200%;width:49.467%;height:37.100%;--y:0.502" aria-label="Latex Skirt">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-latex-skirt.webp" width="594" height="594" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-latex-skirt-orig.webp" width="594" height="594" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Latex Skirt</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="leather" style="left:66.933%;top:50.200%;width:16.133%;height:12.100%;--y:0.502" aria-label="Harness Buckle">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-harness-buckle.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-harness-buckle-orig.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Harness Buckle</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="rubber" style="left:83.600%;top:50.200%;width:16.400%;height:24.600%;--y:0.502" aria-label="Rubber Hood">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-rubber-hood.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-rubber-hood-orig.webp" width="197" height="394" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Rubber Hood</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="fur" style="left:66.933%;top:62.700%;width:16.133%;height:12.100%;--y:0.627" aria-label="Paw">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-paw.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-paw-orig.webp" width="194" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Paw</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:0.000%;top:62.700%;width:16.400%;height:12.100%;--y:0.627" aria-label="MX Boot">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-mx-boot.webp" width="197" height="194" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-mx-boot-orig.webp" width="197" height="194" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">MX Boot</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="drag" style="left:0.000%;top:75.200%;width:16.400%;height:24.800%;--y:0.752" aria-label="Claws">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-claws.webp" width="197" height="397" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-claws-orig.webp" width="197" height="397" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Claws</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:66.933%;top:75.200%;width:33.067%;height:24.800%;--y:0.752" aria-label="Cuffs">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-cuffs.webp" width="397" height="397" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-cuffs-orig.webp" width="397" height="397" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Cuffs</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="gear" style="left:16.933%;top:87.700%;width:16.133%;height:12.300%;--y:0.877" aria-label="Mesh Strap">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-mesh-strap.webp" width="194" height="197" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-mesh-strap-orig.webp" width="194" height="197" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Mesh Strap</span>
-        </button>
-        <button type="button" class="dcs__kachel" data-kat="leather" style="left:33.600%;top:87.700%;width:32.800%;height:12.300%;--y:0.877" aria-label="Leash">
-          <img class="dcs__bild" src="Media/Tape/dresscode/b-leash.webp" width="394" height="197" alt="" loading="lazy" decoding="async">
-          <img class="dcs__orig" src="Media/Tape/dresscode/b-leash-orig.webp" width="394" height="197" alt="" loading="lazy" decoding="async">
-          <span class="dcs__name">Leash</span>
-        </button>
-      </div>
-      </div>
-    </div>
     <div class="dc__listen">
       <div class="dc__liste dc__liste--rein">
         <h3 class="dc__zwischen">Gets you in</h3>
@@ -415,6 +221,242 @@
           <li><span aria-hidden="true">&times;</span> Just a harness and a jockstrap</li>
           <li><span aria-hidden="true">&times;</span> &ldquo;I don&rsquo;t wanna feel part of this&rdquo; outfits</li>
         </ul>
+      </div>
+    </div>
+    </div>
+    <!-- Scanner: bearbeitete Kachel, beim Hinscrollen faehrt einmal eine Scan-Linie
+         drueber und zeigt kurz das Original. Hover/Antippen deckt einzeln auf, die
+         Archetypen heben passende Kacheln hervor. Position je Kachel per --x/--y
+         (Desktop, 22 Spalten) und --mx/--my (Handy, 8 Spalten), gepackt von dc-build.py.
+         Quellen: 16_Macro_A / 17_Macro_B, eigene Fotos, zwei Cosplay-Fotos von Unsplash
+         (Unsplash License: Ashley Levinson, Chandler Cruttenden). -->
+    <div class="dcs" id="dc-scanner">
+      <div class="dcs__leiste" role="group" aria-label="Filter looks by archetype">
+        <span class="dcs__hinweis">decode your look</span>
+        <button type="button" class="dcs__filter" data-filter="partymonster" aria-pressed="false">Partymonster</button>
+        <button type="button" class="dcs__filter" data-filter="beast" aria-pressed="false">Beast</button>
+        <button type="button" class="dcs__filter" data-filter="diva" aria-pressed="false">Diva</button>
+        <button type="button" class="dcs__filter" data-filter="gearhead" aria-pressed="false">Gearhead</button>
+        <button type="button" class="dcs__filter" data-filter="skin" aria-pressed="false">Skin</button>
+        <button type="button" class="dcs__filter" data-filter="creator" aria-pressed="false">Creator</button>
+        <button type="button" class="dcs__filter" data-filter="phantom" aria-pressed="false">Phantom</button>
+      </div>
+      <div class="dcs__raster" style="--zeilen:6;--mzeilen:17">
+        <button type="button" class="dcs__kachel" data-kat="beast creator" style="--x:1;--y:1;--mx:1;--my:1;--w:1;--h:1" aria-label="Pup Hood">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-clown-nose.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-clown-nose-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Pup Hood</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast" style="--x:2;--y:1;--mx:2;--my:1;--w:2;--h:1" aria-label="Leash">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-leash.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-leash-orig.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Leash</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast skin" style="--x:4;--y:1;--mx:4;--my:1;--w:2;--h:2" aria-label="Latex Pup">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-latex-pup.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-latex-pup-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Latex Pup</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead skin" style="--x:6;--y:1;--mx:6;--my:1;--w:2;--h:2" aria-label="MX Helmets">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-helmets.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-helmets-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">MX Helmets</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="phantom partymonster" style="--x:8;--y:1;--mx:1;--my:2;--w:2;--h:2" aria-label="Balaclava">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-balaclava.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-balaclava-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Balaclava</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="creator beast" style="--x:10;--y:1;--mx:8;--my:1;--w:1;--h:1" aria-label="Collar Tie">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-collar-tie.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-collar-tie-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Collar Tie</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva creator" style="--x:11;--y:1;--mx:3;--my:2;--w:1;--h:1" aria-label="Makeup">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-drag-eye.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-drag-eye-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Makeup</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast" style="--x:12;--y:1;--mx:8;--my:2;--w:1;--h:2" aria-label="Tail">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-tail.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-tail-orig.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Tail</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead phantom" style="--x:13;--y:1;--mx:3;--my:3;--w:2;--h:2" aria-label="Goggle">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-goggle.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-goggle-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Goggle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="creator phantom partymonster" style="--x:15;--y:1;--mx:5;--my:3;--w:2;--h:2" aria-label="Cosplay">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-punk-deadpool.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-punk-deadpool-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Cosplay</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin gearhead" style="--x:17;--y:1;--mx:1;--my:4;--w:2;--h:2" aria-label="PVC Harness">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-harness.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-harness-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">PVC Harness</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:19;--y:1;--mx:7;--my:3;--w:1;--h:1" aria-label="MX Boot">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-mx-boot.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-mx-boot-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">MX Boot</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster diva" style="--x:20;--y:1;--mx:7;--my:4;--w:2;--h:2" aria-label="Platform">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-platform.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-platform-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Platform</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast partymonster" style="--x:22;--y:1;--mx:3;--my:5;--w:1;--h:1" aria-label="Fangs">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-fangs.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-fangs-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fangs</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast creator" style="--x:1;--y:2;--mx:4;--my:5;--w:2;--h:2" aria-label="Fursuit">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-hyena-eye.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-hyena-eye-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fursuit</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster diva" style="--x:4;--y:3;--mx:1;--my:6;--w:3;--h:2" aria-label="Holo Chain">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-holo-chain.webp" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-holo-chain-orig.webp" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Holo Chain</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva beast" style="--x:3;--y:2;--mx:6;--my:5;--w:1;--h:2" aria-label="Claws">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-claws.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-claws-orig.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Claws</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin diva" style="--x:7;--y:3;--mx:4;--my:7;--w:3;--h:3" aria-label="Latex Skirt">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-latex-skirt.webp" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-latex-skirt-orig.webp" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Latex Skirt</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="phantom skin" style="--x:10;--y:2;--mx:7;--my:6;--w:1;--h:2" aria-label="Rubber Hood">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-rubber-hood.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-rubber-hood-orig.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Rubber Hood</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:11;--y:2;--mx:8;--my:6;--w:1;--h:1" aria-label="Harness Buckle">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-harness-buckle.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-harness-buckle-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Harness Buckle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead" style="--x:11;--y:3;--mx:1;--my:8;--w:2;--h:1" aria-label="Belt Buckle">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-belt-buckle.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-belt-buckle-orig.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Belt Buckle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="phantom gearhead" style="--x:13;--y:3;--mx:7;--my:8;--w:2;--h:2" aria-label="Gas Mask">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-filter.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-filter-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Gas Mask</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster gearhead" style="--x:15;--y:3;--mx:1;--my:9;--w:2;--h:3" aria-label="Race Socks">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-race-socks.webp" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-race-socks-orig.webp" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Race Socks</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead beast" style="--x:17;--y:3;--mx:3;--my:10;--w:2;--h:2" aria-label="Race Jersey">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-jersey.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-jersey-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Race Jersey</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="phantom gearhead" style="--x:19;--y:2;--mx:8;--my:7;--w:1;--h:1" aria-label="Leather Mask">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-leather-mask.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-leather-mask-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Leather Mask</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead phantom" style="--x:19;--y:3;--mx:5;--my:10;--w:2;--h:2" aria-label="Cuffs">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-cuffs.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-cuffs-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Cuffs</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin diva" style="--x:22;--y:2;--mx:3;--my:8;--w:1;--h:2" aria-label="Fishnet">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-fishnet.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-fishnet-orig.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fishnet</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster creator" style="--x:1;--y:4;--mx:1;--my:12;--w:3;--h:3" aria-label="Spikes">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-spikes.webp" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-spikes-orig.webp" width="600" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Spikes</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="creator gearhead" style="--x:10;--y:4;--mx:7;--my:10;--w:2;--h:3" aria-label="Moto Cosplay">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-moto-deadpool.webp" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-moto-deadpool-orig.webp" width="400" height="600" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Moto Cosplay</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="creator" style="--x:21;--y:3;--mx:4;--my:12;--w:1;--h:1" aria-label="Tie Rings">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-tie-rings.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-tie-rings-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Tie Rings</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead partymonster" style="--x:12;--y:4;--mx:5;--my:12;--w:1;--h:2" aria-label="Buckle Boot">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-buckle-boot.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-buckle-boot-orig.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Buckle Boot</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast" style="--x:21;--y:4;--mx:6;--my:12;--w:1;--h:1" aria-label="Paw">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-paw.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-paw-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Paw</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin gearhead phantom" style="--x:4;--y:5;--mx:6;--my:13;--w:2;--h:2" aria-label="Neoprene Suit">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-neoprene.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-neoprene-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Neoprene Suit</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast skin" style="--x:13;--y:5;--mx:4;--my:14;--w:2;--h:2" aria-label="Rubber Pups">
+          <img class="dcs__bild" src="Media/Tape/dresscode/n-rubber-pups.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/n-rubber-pups-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Rubber Pups</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead partymonster" style="--x:17;--y:5;--mx:1;--my:15;--w:2;--h:2" aria-label="MX Goggle">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-mx-goggle.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-mx-goggle-orig.webp" width="400" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">MX Goggle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast gearhead" style="--x:19;--y:5;--mx:6;--my:15;--w:3;--h:2" aria-label="Neoprene Hood">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-pup-hood.webp" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-pup-hood-orig.webp" width="600" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Neoprene Hood</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva skin" style="--x:22;--y:4;--mx:4;--my:13;--w:1;--h:1" aria-label="Lace">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-lace.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-lace-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Lace</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva partymonster" style="--x:7;--y:6;--mx:3;--my:16;--w:2;--h:1" aria-label="Fan">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-fan.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-fan-orig.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fan</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="gearhead partymonster" style="--x:15;--y:6;--mx:1;--my:17;--w:2;--h:1" aria-label="Visor">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-visor.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-visor-orig.webp" width="400" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Visor</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="beast partymonster" style="--x:6;--y:5;--mx:8;--my:13;--w:1;--h:2" aria-label="Fur Legwarmer">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-fur-legwarmer.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-fur-legwarmer-orig.webp" width="200" height="400" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Fur Legwarmer</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="partymonster gearhead" style="--x:22;--y:5;--mx:3;--my:15;--w:1;--h:1" aria-label="Lilac Goggle">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-lilac-goggle.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-lilac-goggle-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Lilac Goggle</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="diva skin" style="--x:9;--y:6;--mx:5;--my:16;--w:1;--h:1" aria-label="Lips">
+          <img class="dcs__bild" src="Media/Tape/dresscode/a-lips.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/a-lips-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Lips</span>
+        </button>
+        <button type="button" class="dcs__kachel" data-kat="skin" style="--x:12;--y:6;--mx:3;--my:17;--w:1;--h:1" aria-label="Mesh Strap">
+          <img class="dcs__bild" src="Media/Tape/dresscode/b-mesh-strap.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <img class="dcs__orig" src="Media/Tape/dresscode/b-mesh-strap-orig.webp" width="200" height="200" alt="" loading="lazy" decoding="async">
+          <span class="dcs__name">Mesh Strap</span>
+        </button>
       </div>
     </div>
     <div class="dc__fuss">
@@ -498,7 +540,7 @@
       </li>
       <li class="teil">
         <span class="teil__nr">02</span>
-        <img class="teil__bild" src="Media/Tape/bundle/teil-violet-card.webp" width="480" height="640" alt="Violet satin acrylic PURPUR collector card, engraved with the logo, a statement and its number" loading="lazy" decoding="async">
+        <img class="teil__bild" src="Media/Tape/bundle/teil-violet-card.webp?v=2" width="480" height="640" alt="Violet satin acrylic PURPUR collector card, engraved with the logo, a statement and its number" loading="lazy" decoding="async">
         <span class="teil__marke">PURPUR</span>
         <span class="teil__name">Violet card</span>
         <p class="teil__text">Purple satin acrylic, engraved and numbered. The first card of your PURPUR collection.</p>
@@ -578,6 +620,6 @@
     <p style="flex-basis: 100%; margin: 8px 0 0; font-size: 12px; font-weight: 100; letter-spacing: 0.08em; line-height: 1.6; color: #f3ece4; text-align: start">Photos © Velo (<a href="https://instagram.com/velo_doggo" style="color: rgb(243, 236, 228)">@velo_doggo</a>) <br><span style="letter-spacing: 0.96px">© </span>Sharky (<a href="https://instagram.com/gear.sharky" style="color: rgb(243, 236, 228)">@gear.sharky</a>).<br></p>
   </footer>
 </div>
-<script src="tape.js?v=10" defer></script>
+<script src="tape.js?v=11" defer></script>
 </body>
 </html>
