@@ -582,6 +582,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
   background: transparent; color: var(--black); cursor: pointer; transition: background .15s, color .15s, transform .15s;
 }
 .dcs__filter:hover { transform: scale(1.04); }
+.dcs__notiz { margin: 14px 0 0; font-size: 15px; font-weight: 600; letter-spacing: .02em; }
 .dcs__filter[aria-pressed="true"] { background: var(--black); color: var(--acid); }
 .dcs__raster {
   position: relative; display: grid; gap: 4px; padding: 4px; background: var(--black); overflow: hidden;
@@ -623,7 +624,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 }
 @media (max-width: 760px) {
   .dcs__raster { grid-template-columns: repeat(8, minmax(0, 1fr)); aspect-ratio: 8 / var(--mzeilen); gap: 3px; padding: 3px; }
-  .dcs__kachel { grid-column: var(--mx) / span var(--w); grid-row: var(--my) / span var(--h); }
+  .dcs__kachel { grid-column: var(--mx) / span var(--mw); grid-row: var(--my) / span var(--mh); }
   .dcs__hinweis { flex-basis: 100%; }
   .dcs__filter { padding: 8px 12px; font-size: 12px; }
   .dcs__name { font-size: 10px; left: 4px; bottom: 4px; }
