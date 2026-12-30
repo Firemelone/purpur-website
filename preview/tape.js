@@ -143,9 +143,11 @@
   // ---------------------------------------------------------------------------
   var nav = document.getElementById("nav");
   var hero = document.querySelector("[data-hero]");
+  var fab = document.getElementById("fab-ticket");
   if (nav && hero) {
     var navCheck = function () {
       nav.classList.toggle("is-visible", hero.getBoundingClientRect().bottom < 72);
+      if (fab) fab.classList.toggle("is-visible", hero.getBoundingClientRect().bottom < 72);
     };
     window.addEventListener("scroll", navCheck, { passive: true });
     window.addEventListener("resize", navCheck);

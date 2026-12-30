@@ -629,3 +629,22 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
   .dcs__filter { padding: 8px 12px; font-size: 12px; }
   .dcs__name { font-size: 10px; left: 4px; bottom: 4px; }
 }
+
+/* Schwebender Ticket-Knopf (nur mobil) */
+.fab-ticket { display: none; }
+@media (max-width: 760px) {
+  .fab-ticket {
+    display: flex; align-items: center; justify-content: center;
+    position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 70;
+    width: 62px; height: 62px; border-radius: 50%;
+    background: var(--hot); color: var(--black); border: 2px solid var(--black);
+    box-shadow: 4px 4px 0 var(--black);
+    opacity: 0; transform: translateY(24px) scale(.8); pointer-events: none;
+    transition: opacity .3s ease, transform .3s ease;
+  }
+  .fab-ticket.is-visible { opacity: 1; transform: none; pointer-events: auto; animation: fab-schweben 3.2s ease-in-out .3s infinite; }
+  .fab-ticket:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--black); animation: none; }
+  .fab-ticket svg { transform: rotate(-12deg); }
+}
+@keyframes fab-schweben { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .fab-ticket.is-visible { animation: none; } }
