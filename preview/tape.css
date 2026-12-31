@@ -648,3 +648,6 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
 }
 @keyframes fab-schweben { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 @media (prefers-reduced-motion: reduce) { .fab-ticket.is-visible { animation: none; } }
+
+/* Alter Ticketpreis, durchgestrichen neben dem neuen */
+.preis-alt { font-size: .7em; font-weight: 400; opacity: .5; text-decoration: line-through; margin-right: .3em; }
